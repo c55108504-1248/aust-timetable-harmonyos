@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.aust.hm.shike",
+    "vendor": "aust",
+    "versionCode": 2000004,
+    "versionName": "2.0.4",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}

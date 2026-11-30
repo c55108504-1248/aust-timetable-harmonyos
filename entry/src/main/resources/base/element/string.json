@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "安理课表 · 安徽理工大学教务时间轴课程表"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "安理课表主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "安理课表"
+    }
+  ]
+}
