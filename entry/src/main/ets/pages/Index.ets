@@ -1061,7 +1061,7 @@ struct Index {
           .margin({ top: this.getTopSafeVp() + 24, bottom: 22 })
 
         Column() {
-          Text('安徽理工大学教务登录')
+          Text('使用本人教务账号登录（非官方）')
             .fontSize(17)
             .fontWeight(FontWeight.Bold)
             .fontColor(this.palette().textPrimary)
@@ -1071,7 +1071,7 @@ struct Index {
             .fontSize(12)
             .fontColor(this.palette().textSecondary)
             .margin({ bottom: 6 })
-          TextInput({ placeholder: '请输入学号', text: this.accountInput })
+          TextInput({ placeholder: '请输入本人学号', text: this.accountInput })
             .height(46)
             .borderRadius(10)
             .backgroundColor(this.palette().bgElevated)
@@ -1085,7 +1085,7 @@ struct Index {
             .fontSize(12)
             .fontColor(this.palette().textSecondary)
             .margin({ top: 14, bottom: 6 })
-          TextInput({ placeholder: '请输入教务系统密码', text: this.passwordInput })
+          TextInput({ placeholder: '默认一般为身份证后六位', text: this.passwordInput })
             .type(InputType.Password)
             .height(46)
             .borderRadius(10)
@@ -1095,6 +1095,12 @@ struct Index {
             .onChange((v: string) => {
               this.passwordInput = v;
             })
+
+          Text('提示：账号为本人学号，教务初始密码默认一般为身份证后六位（若已修改请填写新密码）。')
+            .fontSize(11)
+            .lineHeight(17)
+            .fontColor(this.palette().textMuted)
+            .margin({ top: 8 })
 
           if (this.statusBanner.length > 0) {
             Row() {
@@ -1160,11 +1166,11 @@ struct Index {
         .alignItems(HorizontalAlign.Start)
 
         Column() {
-          Text('安全与隐私说明')
+          Text('非官方第三方开源客户端说明')
             .fontSize(13)
             .fontWeight(FontWeight.Medium)
             .fontColor(this.palette().textPrimary)
-          Text('• 零中转服务器：手机直连学校官方接口 jwglyd.aust.edu.cn。\n• 硬件级存储：账号密码通过鸿蒙 AssetStoreKit 加密保存在本机。\n• 个人开源项目，非安徽理工大学官方应用。')
+          Text('• 本软件为个人学习开源工具，非安徽理工大学官方应用。\n• 零中转服务器：仅凭本人账号在本地直连学校系统，凭据经鸿蒙 AssetStoreKit 硬件加密保存在本机。\n• 课表、成绩及考场安排最终请以学校官方教务系统为准。')
             .fontSize(12)
             .lineHeight(20)
             .fontColor(this.palette().textSecondary)
